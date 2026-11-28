@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-11-27T16:25:22.121Z",
+  "ranAt": "2026-11-28T15:17:54.924Z",
   "sourcesChecked": 12,
-  "candidatesFound": 43,
-  "totalGrants": 289,
+  "candidatesFound": 44,
+  "totalGrants": 294,
   "log": [
     {
       "source": "GOV.UK — Finance and support for your business",
@@ -47,7 +47,7 @@
     {
       "source": "King's Trust — Enterprise programme",
       "ok": false,
-      "error": "HTTP 403"
+      "error": "HTTP 404"
     },
     {
       "source": "Brave Search — 通用资助/加速器搜索",
@@ -57,7 +57,7 @@
     {
       "source": "Brave Search — LinkedIn 站内搜索 (grant/accelerator 帖子)",
       "ok": true,
-      "matches": 15
+      "matches": 16
     },
     {
       "source": "Claude 网络调研 (语义理解搜索)",
@@ -66,16 +66,16 @@
     }
   ],
   "sourceLastRun": {
-    "gov-business-finance": "2026-11-27",
-    "innovate-uk-connect-opportunities": "2026-11-27",
-    "ifs-search": "2026-11-27",
-    "rnid-funding": "2026-11-27",
-    "unltd-awards": "2026-11-27",
-    "raeng-enterprise-fellowships": "2026-11-27",
+    "gov-business-finance": "2026-11-28",
+    "innovate-uk-connect-opportunities": "2026-11-28",
+    "ifs-search": "2026-11-28",
+    "rnid-funding": "2026-11-28",
+    "unltd-awards": "2026-11-28",
+    "raeng-enterprise-fellowships": "2026-11-28",
     "fundsforngos-individuals": "2026-09-16",
-    "fundsforngos-health": "2026-11-27",
-    "brave-web-search": "2026-11-27",
-    "brave-linkedin-search": "2026-11-27",
+    "fundsforngos-health": "2026-11-28",
+    "brave-web-search": "2026-11-28",
+    "brave-linkedin-search": "2026-11-28",
     "claude-web-research": "2026-07-20"
   }
 }
