@@ -352,7 +352,7 @@
       "accessibility"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Help Privacy Cookies Accessibility statement Contact Terms and conditions Rhestr o Wasanaethau Cymraeg Government Digital Service All content is available under the Open Government Licence v3.0, except where otherwise stated"
@@ -373,7 +373,7 @@
       "Horizon Europe"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Filter by AgrifoodBiotechnologyChemistryCreative IndustriesDesignDigitalElectronicsEnergyGeospatialGlobalHealthIndustrial MathsInfrastructureInvestmentKnowledge Transfer PartnershipsManufacturingMaterialsPhotonicsPlaceQuantumRobotics & AISecurity & DefenceSensorsSpaceSustainabilityTransportWater Sort By: Default Sort O"
@@ -412,7 +412,7 @@
       "accessibility"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Innovate UK Innovation funding advice Events Connect to innovation experts Innovate UK blog Accessibility Terms and conditions Contact us How to apply for funding Latest funding opportunities GOV.UK uses cookies to make the site simpler. Find out more about cookies. All content is available under the Open Government Li"
@@ -431,7 +431,7 @@
       "hearing loss"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "We're finding new treatments for hearing loss and tinnitus. Discover our research"
@@ -450,7 +450,7 @@
       "hearing loss"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Our Discovery Research Grants support projects that will generate knowledge to underpin the discovery of treatments for hearing loss or tinnitus, or improve how new treatments are developed and tested. Find out more about the Discovery Research Grant."
@@ -469,7 +469,7 @@
       "deaf"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Our PhD studentship scheme aims to encourage the best students to become involved in hearing, deafness and tinnitus research in the UK. Find out more about the PhD studentships."
@@ -488,7 +488,7 @@
       "hearing loss"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Our Innovation Seed Fund aims to provide funding to support a range of valuable small scale activities Through our Innovation Seed Fund grants, we aim to pump-prime innovative research into the causes, treatment and diagnosis of hearing loss, tinnitus and other hearing-related conditions. Find out more about the Innova"
@@ -518,19 +518,18 @@
     "tags": [],
     "deadlineDate": null,
     "deadlineHint": null,
-    "summary": "The Difference Engine is a portable, affordable system that makes theatre performances accessible to deaf, hard-of-hearing, blind and partially sighted audiences in diverse venues.",
+    "summary": "Assistive technology is any product or service designed to enable independence for disabled and older people.",
     "link": "https://www.gov.uk/government/publications/assistive-technology-research-and-development-work-2024-to-2025/research-and-development-work-relating-to-assistive-technology-2024-to-2025",
     "source": "auto",
     "verified": false,
     "matchedKeywords": [
-      "deaf",
       "assistive technology"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-11-29",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
-    "snippet": "The Difference Engine is a portable, affordable system that makes theatre performances accessible to deaf, hard-of-hearing, blind and partially sighted audiences in diverse venues."
+    "snippet": "Assistive technology is any product or service designed to enable independence for disabled and older people."
   },
   {
     "id": "auto-a09993c57ab3",
@@ -550,7 +549,7 @@
     "firstSeen": "2026-07-06",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Deaf-friendly fire alarms may also be supplied by your local fire service. Ask your local social care or sensory service if they will provide assistive technology for the home. There are also grants, disability benefits and other financial support to help deaf children and young people get assistive technology."
   },
   {
@@ -568,7 +567,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Assistive technology can help deaf children and young people communicate, learn, and take part more fully in everyday life."
@@ -627,7 +626,7 @@
       "deaf"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "The Peter Greenwood Memorial Trust gives grants of up to £1,000 for books or equipment to students who are deaf or hearing impaired undertaking courses in further or higher education or…"
@@ -665,7 +664,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "The Janki Saye Foundation provides grants to fund assistive technologies which can transform the lives of people with disabilities and special needs…"
@@ -707,7 +706,7 @@
     "firstSeen": "2026-07-06",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Radio aids Radio aids help deaf children and young people hear more clearly over distances or in noisy environments, like classrooms. Soundfield systems Soundfield systems provide clear and consistent sound throughout a room to help improve the listening conditions. Streamers Streamers connect to devices such as comput"
   },
   {
@@ -724,7 +723,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "There is clearly much progress to be made with regard to employment. Assistive technology will play"
@@ -743,7 +742,7 @@
       "disability"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "This year, startups will be joining the accelerator from Australia, Canada, the United States and the United Kingdom."
@@ -785,7 +784,7 @@
     "firstSeen": "2026-07-06",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Around 12 million people in the UK are D/deaf or have hearing loss. There is a range of assistive technology that can help individuals manage their hearing loss and remove potential barriers to full participation in education, work, and leisure activities."
   },
   {
@@ -886,7 +885,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-07-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "This grant can cover the costs of devices or assistive technology for employees."
@@ -1321,7 +1320,7 @@
       "deaf"
     ],
     "firstSeen": "2026-07-08",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Through the CDI, which is funded through the nationwide £100m Government Innovation Accelerator, David has developed a pioneering…"
@@ -1341,7 +1340,7 @@
       "deaf"
     ],
     "firstSeen": "2026-07-10",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "If you are deaf, have hearing loss or tinnitus, Access to Work may be able to cover the cost of any communication support or technology…"
@@ -1418,7 +1417,7 @@
     "firstSeen": "2026-07-10",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "AADHH is a 501c3 nonprofit organization whose mission is to provide educational and… · Experience: ASSOCIATION FOR THE ADVANCEMENT OF DEAF &amp; HARD OFF HEARING · Location: Detroit · 4 connections on LinkedIn. View AADHH Nonprofit’s profile on LinkedIn, a professional community of 1 billion ..."
   },
   {
@@ -1477,7 +1476,7 @@
       "disability"
     ],
     "firstSeen": "2026-07-11",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Khosla Ventures has invested in startups in the disability space, including a recent seed investment in Ava.me, which offers an…"
@@ -2010,7 +2009,7 @@
       "accessibility"
     ],
     "firstSeen": "2026-08-06",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Accessibility Contact us Jobs Newsletter News and stories Media centre"
@@ -2190,7 +2189,7 @@
     "firstSeen": "2026-08-20",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Action Deafness provides assistive technology and equipment for Deaf, Deafblind, and Hard of Hearing people, vital in enhancing their quality of life by offering practical solutions that help with communication and make everyday living more ..."
   },
   {
@@ -2364,7 +2363,7 @@
     "firstSeen": "2026-09-05",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Radio aids Radio aids help deaf children and young people hear more clearly over distances or in noisy environments, like classrooms. Soundfield systems Soundfield systems provide clear and consistent sound throughout a room to help improve the listening conditions. Streamers Streamers connect to devices such as comput"
   },
   {
@@ -2649,7 +2648,7 @@
     "firstSeen": "2026-09-24",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "For the last two decades, I’ve been advocating for change to accessible hearing solutions. As an executive leader in consumer electronics and as a Board member of the Hearing Loss Association of America, Consumer Technology Association, and Deaf Kids Code - I’ve been advocating for legislative change."
   },
   {
@@ -2846,7 +2845,7 @@
     "firstSeen": "2026-10-08",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Everyone’s needs are different, and using hearing aids or implants is a personal choice. Discover the wide range of specialist technology products available to support deaf children and young people with communication and independence."
   },
   {
@@ -2902,7 +2901,7 @@
       "hard of hearing"
     ],
     "firstSeen": "2026-10-15",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Speaksee products have been officially recognised within the UK as important tools for people who are deaf or hard of hearing, providing critical…"
@@ -2986,7 +2985,7 @@
     "firstSeen": "2026-10-18",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Deaf-friendly fire alarms may also be supplied by your local fire service. Ask your local social care or sensory service if they will provide assistive technology for the home. There are also grants, disability benefits and other financial support to help deaf children and young people get assistive technology."
   },
   {
@@ -3119,7 +3118,7 @@
     "firstSeen": "2026-10-25",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false,
+    "stale": true,
     "snippet": "Video Description (Accessibility): A fast-paced video announces that Independence First has been awarded a $200,000 matching grant from the Green Bay Packers Foundation. The video combines on-screen text with footage of wheelchair repairs, ..."
   },
   {
@@ -3199,7 +3198,7 @@
     "firstSeen": "2026-10-29",
     "lastSeen": "2026-10-29",
     "isNew": false,
-    "stale": false
+    "stale": true
   },
   {
     "id": "auto-9a7277d23663",
@@ -3215,7 +3214,7 @@
       "hearing loss"
     ],
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "MRC grant will fund translation and validation of technology to correct the “neural distortions” caused by hearing loss in partnership…"
@@ -3276,7 +3275,7 @@
       "hard of hearing"
     ],
     "firstSeen": "2026-10-30",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "HHS0015874, offering $6.8 million in state funding for organizations serving Texans who are deaf, deafblind, or hard of hearing."
@@ -3793,7 +3792,7 @@
       "disability"
     ],
     "firstSeen": "2026-11-04",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "…innovative solutions. Their Let’sTalkSign solution enables easy two-way communication between deaf, speech &amp; hearing impaired and…"
@@ -3926,7 +3925,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-11-05",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Thank you to Brampton Venture Zone by TMU and Altitude Accelerator for creating a space where innovators, investors, and industry can…"
@@ -4460,7 +4459,7 @@
       "deep tech"
     ],
     "firstSeen": "2026-11-11",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "From the UK's top ranked start up accelerator, Enterprise Fellowships is our flagship programme for spinouts and startups. Researchers and recent graduates are equipped with the skills, confidence and networks to become better entrepreneurs. With tailored training, coaching, and mentorship from leading engineers, you w"
@@ -4593,7 +4592,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-11-12",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "The crowdfunding goal is £400,000 to fund the manufacture of an initial batch of 1,000 Orsana tabletop devices with accompanying wireless…"
@@ -4785,7 +4784,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-11-14",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "The grant funds three service areas: Resource Specialist services — advocacy, assistive technology demos, training, and community…"
@@ -4881,7 +4880,7 @@
       "deep tech"
     ],
     "firstSeen": "2026-11-17",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Pathfinder Open stage 1: deadline 25 Feb 2027. Challenges: deadline 29 Sep 2027. Taking forward breakthrough deep tech projects (TRL 1-4), including ringfenced challenge funding for quantum, AI, and materials for electrical energy."
@@ -5810,7 +5809,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "The ATA will also help the startups with raising funds and build distribution channels for their solutions."
@@ -5849,7 +5848,7 @@
       "startup grant"
     ],
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "i-Innovate Innovation Challenge: Eligibility: Assistive Technology and FinTech Startups."
@@ -5888,7 +5887,7 @@
       "elderly"
     ],
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "This cohort is unique with #AT solutions focusing on mobility and hearing issues for children and the elderly."
@@ -5908,7 +5907,7 @@
       "deaf"
     ],
     "firstSeen": "2026-11-30",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "…and public interactions. Funding for the upgrades was supported by a grant through the New Jersey Division of the Deaf and Hard…"
@@ -6003,7 +6002,7 @@
       "hard of hearing"
     ],
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "The average annual element payment for deaf or hard of hearing being £16,900."
@@ -6022,7 +6021,7 @@
       "deaf"
     ],
     "firstSeen": "2026-12-03",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "AI Tech Supports 12K followers Rylo Raises $85M to Advance #AI-Powered Communication for the Deaf and Hard-of-Hearing Community Rylo…"
@@ -6098,7 +6097,7 @@
       "disability"
     ],
     "firstSeen": "2026-12-04",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Rylo, an AI communication platform for deaf and hard-of-hearing people, raised $85m in June 2026, with new investment led by Canaan…"
@@ -6118,7 +6117,7 @@
       "hard of hearing"
     ],
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "RNID signposting and small grants for assistive tech · Every UK scheme that gives deaf and hard-of-hearing people free or funded…"
@@ -6156,7 +6155,7 @@
       "deaf"
     ],
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "This initiative, supported with £8.45 million in funding, involves researchers from Surrey, Oxford, UCL, and the Deaf community."
@@ -6195,7 +6194,7 @@
       "deaf"
     ],
     "firstSeen": "2026-12-07",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": false,
     "stale": false,
     "snippet": "Case Study: Satellite Displays’ Badger Utilizes Microphones from Knowles Corporation to Support Millions with Hearing Loss There are…"
@@ -6236,7 +6235,7 @@
     ],
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-10",
-    "isNew": true,
+    "isNew": false,
     "stale": false,
     "snippet": "Stanford student co-founds wearable augmented reality device startup that transcribes live captions for Deaf and Hard of Hearing people."
   },
@@ -6255,7 +6254,7 @@
     ],
     "firstSeen": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "isNew": true,
+    "isNew": false,
     "stale": false
   },
   {
@@ -6272,7 +6271,7 @@
       "assistive technology"
     ],
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": true,
     "stale": false,
     "snippet": "Quadri Adejumo of Techparley reports how AT4D’s $500,000 Momentous Fund aims to accelerate assistive technology innovation across Africa."
@@ -6329,9 +6328,10 @@
       "deaf"
     ],
     "firstSeen": "2026-12-11",
-    "lastSeen": "2026-12-11",
+    "lastSeen": "2026-12-13",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "We joined the Boost.vc startup accelerator, where we spent 16 hours a day in a basement to finish the first working version of our app."
   },
   {
     "id": "auto-e63aa6ca1c4b",
@@ -6347,8 +6347,9 @@
       "deaf"
     ],
     "firstSeen": "2026-12-12",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-13",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "A graduate who developed a sensory alarm for people who are deaf and hard-of-hearing has won this year&#x27;s UK James Dyson Award."
   }
 ]
