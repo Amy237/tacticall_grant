@@ -2783,9 +2783,9 @@
       "deaf"
     ],
     "firstSeen": "2026-10-01",
-    "lastSeen": "2026-10-28",
+    "lastSeen": "2026-12-16",
     "isNew": false,
-    "stale": true,
+    "stale": false,
     "snippet": "CSD Social Venture Fund↗Investing in startups that spark social change and build a more equitable future. Focus on deaf/hard-of-hearing."
   },
   {
@@ -4670,7 +4670,7 @@
       "disability"
     ],
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-12",
+    "lastSeen": "2026-12-16",
     "isNew": false,
     "stale": false,
     "snippet": "We Hear You: Creates assistive technology to benefit everyone, literally opening doors and turning them into gateways instead of…"
@@ -6107,7 +6107,7 @@
     "tags": [],
     "deadlineDate": null,
     "deadlineHint": null,
-    "summary": "RNID signposting and small grants for assistive tech · Every UK scheme that gives deaf and hard-of-hearing people free or funded…",
+    "summary": "Ask your GP for a referral to NHS Audiology if you don&#x27;t already have hearing aids.",
     "link": "https://deafping.com/blog/free-equipment-for-deaf-and-hard-of-hearing-uk",
     "source": "auto",
     "verified": false,
@@ -6119,7 +6119,7 @@
     "lastSeen": "2026-12-16",
     "isNew": false,
     "stale": false,
-    "snippet": "RNID signposting and small grants for assistive tech · Every UK scheme that gives deaf and hard-of-hearing people free or funded…"
+    "snippet": "Ask your GP for a referral to NHS Audiology if you don&#x27;t already have hearing aids."
   },
   {
     "id": "auto-53c2fdefd1b3",
@@ -6388,7 +6388,8 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "There is clearly much progress to be made with regard to employment. Assistive technology will play"
   },
   {
     "id": "auto-f0dd112045ed",
@@ -6407,7 +6408,8 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "HHS0015874, offering $6.8 million in state funding for organizations serving Texans who are deaf, deafblind, or hard of hearing."
   },
   {
     "id": "auto-8cad4d53299a",
@@ -6425,7 +6427,8 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "This validates our belief that communication gaps for the Deaf and Hard-of-Hearing community can be meaningfully bridged."
   },
   {
     "id": "auto-192fa3cb74bb",
@@ -6444,7 +6447,8 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "HHS0015874, offering $6.8 million in state funding for organizations serving Texans who are deaf, deafblind, or hard of hearing."
   },
   {
     "id": "auto-f3503a65ae6f",
@@ -6463,7 +6467,8 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "…and the gaming industry, we are currently seeking additional funding to help accelerate Gen 2 Please contact me via…"
   },
   {
     "id": "auto-e83f2372bac0",
@@ -6482,7 +6487,8 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "Age-related hearing loss and deafness are no longer the verdicts but a problem to resolve."
   },
   {
     "id": "auto-ae9cadefab15",
@@ -6500,6 +6506,7 @@
     "firstSeen": "2026-12-16",
     "lastSeen": "2026-12-16",
     "isNew": true,
-    "stale": false
+    "stale": false,
+    "snippet": "All supported startups also receive a microgrant of 2500 EUR. Deadline: 15 April #opportunities #calls #deadlines"
   }
 ]

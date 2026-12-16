@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-16T02:05:40.653Z",
+  "ranAt": "2026-12-16T16:55:09.332Z",
   "sourcesChecked": 12,
-  "candidatesFound": 41,
+  "candidatesFound": 40,
   "totalGrants": 338,
   "log": [
     {
@@ -47,12 +47,12 @@
     {
       "source": "King's Trust — Enterprise programme",
       "ok": false,
-      "error": "HTTP 403"
+      "error": "HTTP 404"
     },
     {
       "source": "Brave Search — 通用资助/加速器搜索",
       "ok": true,
-      "matches": 19
+      "matches": 18
     },
     {
       "source": "Brave Search — LinkedIn 站内搜索 (grant/accelerator 帖子)",
