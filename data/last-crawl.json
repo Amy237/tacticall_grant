@@ -1,8 +1,8 @@
 {
-  "ranAt": "2026-12-22T13:44:57.371Z",
+  "ranAt": "2026-12-23T13:26:41.418Z",
   "sourcesChecked": 12,
   "candidatesFound": 42,
-  "totalGrants": 344,
+  "totalGrants": 345,
   "log": [
     {
       "source": "GOV.UK — Finance and support for your business",
@@ -66,16 +66,16 @@
     }
   ],
   "sourceLastRun": {
-    "gov-business-finance": "2026-12-22",
-    "innovate-uk-connect-opportunities": "2026-12-22",
-    "ifs-search": "2026-12-22",
-    "rnid-funding": "2026-12-22",
-    "unltd-awards": "2026-12-22",
-    "raeng-enterprise-fellowships": "2026-12-22",
+    "gov-business-finance": "2026-12-23",
+    "innovate-uk-connect-opportunities": "2026-12-23",
+    "ifs-search": "2026-12-23",
+    "rnid-funding": "2026-12-23",
+    "unltd-awards": "2026-12-23",
+    "raeng-enterprise-fellowships": "2026-12-23",
     "fundsforngos-individuals": "2026-09-16",
-    "fundsforngos-health": "2026-12-22",
-    "brave-web-search": "2026-12-22",
-    "brave-linkedin-search": "2026-12-22",
+    "fundsforngos-health": "2026-12-23",
+    "brave-web-search": "2026-12-23",
+    "brave-linkedin-search": "2026-12-23",
     "claude-web-research": "2026-07-20"
   }
 }
