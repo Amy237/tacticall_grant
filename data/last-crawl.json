@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-23T13:26:41.418Z",
+  "ranAt": "2026-12-24T13:33:26.607Z",
   "sourcesChecked": 12,
-  "candidatesFound": 42,
+  "candidatesFound": 41,
   "totalGrants": 345,
   "log": [
     {
@@ -57,7 +57,7 @@
     {
       "source": "Brave Search — LinkedIn 站内搜索 (grant/accelerator 帖子)",
       "ok": true,
-      "matches": 14
+      "matches": 13
     },
     {
       "source": "Claude 网络调研 (语义理解搜索)",
@@ -66,16 +66,16 @@
     }
   ],
   "sourceLastRun": {
-    "gov-business-finance": "2026-12-23",
-    "innovate-uk-connect-opportunities": "2026-12-23",
-    "ifs-search": "2026-12-23",
-    "rnid-funding": "2026-12-23",
-    "unltd-awards": "2026-12-23",
-    "raeng-enterprise-fellowships": "2026-12-23",
+    "gov-business-finance": "2026-12-24",
+    "innovate-uk-connect-opportunities": "2026-12-24",
+    "ifs-search": "2026-12-24",
+    "rnid-funding": "2026-12-24",
+    "unltd-awards": "2026-12-24",
+    "raeng-enterprise-fellowships": "2026-12-24",
     "fundsforngos-individuals": "2026-09-16",
-    "fundsforngos-health": "2026-12-23",
-    "brave-web-search": "2026-12-23",
-    "brave-linkedin-search": "2026-12-23",
+    "fundsforngos-health": "2026-12-24",
+    "brave-web-search": "2026-12-24",
+    "brave-linkedin-search": "2026-12-24",
     "claude-web-research": "2026-07-20"
   }
 }
