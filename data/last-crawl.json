@@ -1,7 +1,7 @@
 {
-  "ranAt": "2026-12-31T14:08:59.697Z",
+  "ranAt": "2027-01-01T14:45:04.386Z",
   "sourcesChecked": 12,
-  "candidatesFound": 44,
+  "candidatesFound": 41,
   "totalGrants": 347,
   "log": [
     {
@@ -12,7 +12,7 @@
     {
       "source": "Innovate UK Business Connect — Opportunities",
       "ok": true,
-      "matches": 2
+      "matches": 0
     },
     {
       "source": "Innovation Funding Service — competition search",
@@ -52,7 +52,7 @@
     {
       "source": "Brave Search — 通用资助/加速器搜索",
       "ok": true,
-      "matches": 19
+      "matches": 18
     },
     {
       "source": "Brave Search — LinkedIn 站内搜索 (grant/accelerator 帖子)",
@@ -66,16 +66,16 @@
     }
   ],
   "sourceLastRun": {
-    "gov-business-finance": "2026-12-31",
-    "innovate-uk-connect-opportunities": "2026-12-31",
-    "ifs-search": "2026-12-31",
-    "rnid-funding": "2026-12-31",
-    "unltd-awards": "2026-12-31",
-    "raeng-enterprise-fellowships": "2026-12-31",
+    "gov-business-finance": "2027-01-01",
+    "innovate-uk-connect-opportunities": "2027-01-01",
+    "ifs-search": "2027-01-01",
+    "rnid-funding": "2027-01-01",
+    "unltd-awards": "2027-01-01",
+    "raeng-enterprise-fellowships": "2027-01-01",
     "fundsforngos-individuals": "2026-09-16",
-    "fundsforngos-health": "2026-12-31",
-    "brave-web-search": "2026-12-31",
-    "brave-linkedin-search": "2026-12-31",
+    "fundsforngos-health": "2027-01-01",
+    "brave-web-search": "2027-01-01",
+    "brave-linkedin-search": "2027-01-01",
     "claude-web-research": "2026-07-20"
   }
 }
